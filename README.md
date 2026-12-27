@@ -17,7 +17,7 @@
   <a href="#compatibility"><img alt="实测 DSH 0.3.0-rc.4" src="https://img.shields.io/badge/Tested-0.3.0--rc.4-brightgreen"></a>
   <a href="https://www.npmjs.com/package/@idealclover/dsh-session-title-studio"><img alt="npm 版本" src="https://img.shields.io/npm/v/@idealclover/dsh-session-title-studio"></a>
   <a href="https://api.npmjs.org/downloads/point/last-month/@idealclover%2Fdsh-session-title-studio"><img alt="npm 近 30 天下载量" src="https://img.shields.io/npm/dm/@idealclover/dsh-session-title-studio"></a>
-  <a href="./LICENSE"><img alt="MIT 许可证" src="https://img.shields.io/badge/License-MIT-blue"></a>
+  <a href="./LICENSE"><img alt="MITNC-1.0 许可证" src="https://img.shields.io/badge/License-MITNC--1.0-blue"></a>
 </p>
 
 侧栏里有三条「帮我看下这个报错」。**上周解决登录问题的是哪一条？**
@@ -127,4 +127,4 @@ npm run check     # 语法检查 + 测试
 
 </details>
 
-[MIT License](./LICENSE)
+[MITNC-1.0](./LICENSE)

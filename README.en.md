@@ -17,7 +17,7 @@
   <a href="#compatibility"><img alt="Tested on DSH 0.3.0-rc.4" src="https://img.shields.io/badge/Tested-0.3.0--rc.4-brightgreen"></a>
   <a href="https://www.npmjs.com/package/@idealclover/dsh-session-title-studio"><img alt="npm version" src="https://img.shields.io/npm/v/@idealclover/dsh-session-title-studio"></a>
   <a href="https://api.npmjs.org/downloads/point/last-month/@idealclover%2Fdsh-session-title-studio"><img alt="npm downloads in the last 30 days" src="https://img.shields.io/npm/dm/@idealclover/dsh-session-title-studio"></a>
-  <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-blue"></a>
+  <a href="./LICENSE"><img alt="MITNC-1.0 license" src="https://img.shields.io/badge/License-MITNC--1.0-blue"></a>
 </p>
 
 Three chats in your sidebar are called “Can you check this error?” **Which one had the fix for last week’s login bug?**
@@ -125,4 +125,4 @@ Run these in the repository root. Without DSH dependencies, Node can still test 
 
 </details>
 
-[MIT License](./LICENSE)
+[MITNC-1.0](./LICENSE)

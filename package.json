@@ -83,7 +83,7 @@
     "test": "node --test test/*.test.js",
     "check": "node --check index.js && node --check client.js && node --check lib/studio.js && node --check lib/policy.js && npm test"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "publishConfig": {
     "access": "public"
   }
