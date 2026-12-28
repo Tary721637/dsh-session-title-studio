@@ -79,6 +79,12 @@ Upgrading from the 0.4.x two-row layout: the bundle patch disables the old `sess
 
 The settings page's **Title model** is a real picker over the current DSH global model catalog, grouped by provider. The chosen route affects **only the auxiliary title request**; the session's own model stays unchanged. Empty means "follow the session model".
 
+**Choose a separate title model for external sessions in DSH Together.** These sessions have no native DSH request route to inherit. When you send the first message in a new session, Studio generates a title from that message while the external harness works on its reply. The sidebar shows a snippet of the first prompt in the meantime.
+
+If Together doesn't provide a pre-send hook, Studio waits for the first turn to finish with a reply before requesting a title. DSH still handles initial titles in native sessions. A manual rename takes precedence even while a title request is in flight.
+
+If `/title status` shows `title-model-required`, select a title model and run `/title refresh` for the current session. Studio does not backfill older sessions automatically.
+
 Selection writes `provider` and `model` atomically, so there is no half-configured intermediate state. The raw fields remain available in YAML:
 
 ```yaml

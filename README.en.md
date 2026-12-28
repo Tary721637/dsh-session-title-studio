@@ -60,6 +60,10 @@ You might get “🔑 Fix login callback 403” or “📦 Resolve npm ERESOLVE 
 
 Studio sends a selection of your messages to the title model. Your original chat stays intact. You can choose a less expensive model for titles without changing your chat model, set a minimum time between automatic updates and cap them per chat per day.
 
+## Can I see a title before Together finishes replying?
+
+Yes. Choose a separate [title model](./docs/configuration.md#title-model) in **Settings → Title Studio**. When you send the first message in a new chat, Studio generates a title while Codex or another external harness works on the reply. On Together versions without a pre-send hook, Studio waits until the first reply finishes.
+
 <details>
 <summary>See the sidebar menu and settings</summary>
 
@@ -76,15 +80,15 @@ The screenshots show example settings, not necessarily the defaults.
 
 ## Installation
 
-**On DSH 0.3, use Studio 0.9.0 or newer.** Studio 0.9.0 supports DSH 0.2 starting at `0.2.1-rc.1` and 0.3 starting at `0.3.0-rc.1`. We ran regression tests on `0.2.2-rc.3`, `0.3.0-rc.1` and `0.3.0-rc.4`.
+**Studio 0.10.0 supports DSH 0.2 and 0.3**, starting at `0.2.1-rc.1` and `0.3.0-rc.1` respectively. We ran regression tests for this release on `0.3.0-rc.4`.
 
 In DSH, open **Plugins → Add plugin → Install a third-party plugin** and paste this package name:
 
 ```text
-@idealclover/dsh-session-title-studio@0.9.0
+@idealclover/dsh-session-title-studio@0.10.0
 ```
 
-If you use **Refresh titles as you chat**, turn it off before enabling **Session Title Studio**. DSH can use only one title provider at a time. If the catalog is behind, use the [GitHub package](https://github.com/idealclover/dsh-session-title-studio/releases/download/v0.9.0/dsh-session-title-studio.tgz).
+If you use **Refresh titles as you chat**, turn it off before enabling **Session Title Studio**. DSH can use only one title provider at a time. If the catalog is behind, use the [GitHub package](https://github.com/idealclover/dsh-session-title-studio/releases/download/v0.10.0/dsh-session-title-studio.tgz).
 
 Open **Settings → Title Studio** to customize it. Wondering why a particular title hasn’t changed? Type `/` in that chat and select `title` to see the result of the last check.
 

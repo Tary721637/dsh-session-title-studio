@@ -62,6 +62,10 @@
 
 起名时，工坊会把你发过的部分消息交给标题模型，不会改动聊天原文。你可以单独给标题选个便宜的模型，聊天还用原来的。你也可以规定每条对话每天最多自动改几次名、两次之间至少隔多久。
 
+## 用 Together 调用其他内核，能在回复前看到标题吗？
+
+可以。在 **设置 → 会话标题工坊** 里单独选一个[标题模型](./docs/configuration.zh.md#title-model)。新对话发出第一条消息后，工坊就能在 Codex 等外部内核处理请求的同时起名。如果 Together 的版本不支持发送前回调，工坊会等首轮回复结束再起名。
+
 <details>
 <summary>看看侧栏菜单和设置页</summary>
 
@@ -78,15 +82,15 @@
 
 ## 怎么安装？
 
-**用 DSH 0.3 的话，请安装工坊 0.9.0 或更新版本。** 工坊 0.9.0 支持 DSH 0.2（从 `0.2.1-rc.1` 起）和 0.3（从 `0.3.0-rc.1` 起）。已在 `0.2.2-rc.3`、`0.3.0-rc.1` 和 `0.3.0-rc.4` 上做过回归测试。
+**工坊 0.10.0 支持 DSH 0.2 和 0.3。** 最低版本分别为 `0.2.1-rc.1` 和 `0.3.0-rc.1`。本版已在 `0.3.0-rc.4` 上做过回归测试。
 
 在 DSH 里打开 **插件 → 添加插件 → 安装第三方插件**，粘贴下面的包名并安装：
 
 ```text
-@idealclover/dsh-session-title-studio@0.9.0
+@idealclover/dsh-session-title-studio@0.10.0
 ```
 
-如果你开了官方的「随对话更新的标题」，先关掉它，再启用 **会话标题工坊**。DSH 同一时间只能用一个插件起标题。如果市场还没同步，可以直接用 [GitHub 安装包](https://github.com/idealclover/dsh-session-title-studio/releases/download/v0.9.0/dsh-session-title-studio.tgz)。
+如果你开了官方的「随对话更新的标题」，先关掉它，再启用 **会话标题工坊**。DSH 同一时间只能用一个插件起标题。如果市场还没同步，可以直接用 [GitHub 安装包](https://github.com/idealclover/dsh-session-title-studio/releases/download/v0.10.0/dsh-session-title-studio.tgz)。
 
 启用后，在 **设置 → 会话标题工坊** 里调整选项。想知道某条对话为什么没改名？在这条对话的输入框里键入 `/`，选择 `title`，就能看到上次检查的结果。
 
